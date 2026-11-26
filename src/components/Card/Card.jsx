@@ -1,68 +1,63 @@
 import Card from 'react-bootstrap/Card';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import { useEffect, useState} from 'react';
+import { useEffect, useState } from 'react';
 import './Card.css'
 import Projetos from '../../../data.js'
 import Ancora from '../Button/Ancora.jsx';
+import { useLanguage } from '../../i18n/LanguageContext.jsx';
 
-const imagens = '../../assets/img/'
 function CardLayout(){
+    const { language, t } = useLanguage();
     const [projetos, setprojetos] = useState([]);
 
     useEffect(() => {
       setprojetos(Projetos);
-      console.log(projetos)
-     
-    }, []); 
+    }, []);
 
     const [expandedIndex, setExpandedIndex] = useState(-1);
-        const toggleContent = (index) => {
-            setExpandedIndex(expandedIndex === index ? -1 : index);
-        };
+    const toggleContent = (index) => {
+        setExpandedIndex(expandedIndex === index ? -1 : index);
+    };
 
     return(
         <>
-    
-        <Row lg={2} md={2} sm={1} className="g-4 mt-4">
-        {projetos.sort((a, b) => b.id - a.id).map((project, index) => (
-        <Col key={index}>
-            <Card className='card-coluna'>
-             
-                <Card.Img variant="top" className='img-card' src={project.img}/>
-                <Card.Body>
-                    <Card.Title className='d-flex align-items-center justify-content-between'>
-                        <div>
-                            <h1>{project.titulo}</h1>
-                            <h2>{project.tecnologias}</h2>
-                        </div>
-                        <button className="btn-projeto" onClick={() => toggleContent(index)}>
-                            {/* Se o card atual está expandido, o botão mostra "VER MENOS", caso contrário, "VER MAIS" */}
-                            {expandedIndex === index ? "Ver menos" : "Ver mais"}
-                        </button>
-                    </Card.Title>
-                        {/* Renderiza o texto do card apenas se ele estiver expandido */}
-                    {expandedIndex === index && (
-                        <div>
-                            <Card.Text>{project.descricao}</Card.Text>
-                            <div className='d-flex align-items-center justify-content-around'>
-                            {Object.values(project.botoes).map((botao, index) => (
-                                
-                                <Ancora key={index} size='btn-projeto' onLink={botao.link}>{botao.label}</Ancora>
-                               
-                                ))}
-                                 </div>                        
-                        </div>
-                    
-                    )}
-                </Card.Body>
-            </Card>
-        </Col>
-    ))}
-            
-        </Row>
-       
-        
+            <Row lg={2} md={2} sm={1} className="g-4 mt-4">
+            {[...projetos].sort((a, b) => b.id - a.id).map((project, index) => {
+                const conteudo = project[language];
+
+                return (
+                <Col key={project.id}>
+                    <Card className='card-coluna'>
+                        <Card.Img variant="top" className='img-card' src={project.img}/>
+                        <Card.Body>
+                            <Card.Title className='d-flex align-items-center justify-content-between'>
+                                <div>
+                                    <h1>{conteudo.titulo}</h1>
+                                    <h2>{conteudo.tecnologias}</h2>
+                                </div>
+                                <button className="btn-projeto" onClick={() => toggleContent(index)}>
+                                    {expandedIndex === index ? t('projects.viewLess') : t('projects.viewMore')}
+                                </button>
+                            </Card.Title>
+                            {expandedIndex === index && (
+                                <div>
+                                    <Card.Text>{conteudo.descricao}</Card.Text>
+                                    <div className='d-flex align-items-center justify-content-around'>
+                                    {conteudo.botoes.map((botao, buttonIndex) => (
+                                        <Ancora key={buttonIndex} size='btn-projeto' onLink={botao.link}>
+                                            {botao.label}
+                                        </Ancora>
+                                    ))}
+                                    </div>
+                                </div>
+                            )}
+                        </Card.Body>
+                    </Card>
+                </Col>
+                );
+            })}
+            </Row>
         </>
     )
 }

@@ -1,0 +1,218 @@
+export const translations = {
+  pt: {
+    meta: {
+      lang: 'pt-BR',
+      title: 'Fernanda Borges - Desenvolvedora Web',
+    },
+    nav: {
+      home: 'Home',
+      projects: 'Projetos',
+      about: 'Sobre',
+      switchToEnglish: 'Mudar para inglês',
+      switchToPortuguese: 'Mudar para português',
+      language: 'Idioma',
+    },
+    home: {
+      greeting: 'Olá, eu sou a Fernanda',
+      intro: 'Sou uma desenvolvedora web, em busca de oportunidades para expandir meus conhecimentos e crescer profissionalmente. Sinta-se à vontade para explorar e me conhecer melhor!',
+      downloadResume: 'Baixar currículo',
+      myProjects: 'Meus Projetos',
+      about: 'Sobre',
+      explore: 'EXPLORAR',
+      talkToMe: 'Falar comigo',
+      contactPitch: 'Interessado no meu trabalho? Entre em contato e vamos conversar',
+      contact: 'Contato',
+      skills: 'Habilidades',
+      skillsList: 'HTML & CSS / JavaScript / PHP / React / JQuery / Bootstrap / Node.js / Vite / PHPMyAdmin / MySQL / PostgreSQL',
+    },
+    modal: {
+      title: 'Informações de contato',
+      scanMe: 'Escaneie-me',
+      close: 'Fechar',
+    },
+    projects: {
+      viewMore: 'Ver mais',
+      viewLess: 'Ver menos',
+    },
+    about: {
+      aboutMe: 'Sobre mim',
+      biography: 'Sou uma desenvolvedora Full-Stack, com uma base sólida em desenvolvimento de interfaces interativas e responsivas, adquirida durante meus estudos acadêmicos e em experiências práticas. Recentemente, me graduei como Tecnólogo em Sistemas para Internet, além de possuir formação técnica em Desenvolvimento de Sistemas para Web. Tenho conhecimento em HTML, CSS, JavaScript, React, Flutter, Node.js, PHP e etc, sempre buscando aplicar essas habilidades em soluções criativas e eficazes para o desenvolvimento web. Tenho facilidade em aprender e me adaptar rapidamente, e estou sempre em busca de novos desafios para aprimorar meus conhecimentos. Possuo curso avançado de inglês e tenho um entendimento e oralidade razoável da língua. Sou uma pessoa proativa, organizada e criativa, sempre trazendo uma abordagem inovadora para os projetos em que me envolvo. Estou pronta para contribuir com a equipe, buscando crescer profissionalmente e agregar valor aos projetos com meu comprometimento e dedicação.',
+      educationTitle: 'Formação',
+      education: [
+        {
+          title: 'Tecnólogo em Sistema para Internet',
+          institution: 'Instituto Federal de Brasília (IFB)',
+          period: '03/2022 à 09/2024',
+        },
+        {
+          title: 'Técnico em Desenvolvimento de Sistema para Web',
+          institution: 'Instituto Federal de Brasília (IFB)',
+          period: '02/2020 à 09/2021',
+        },
+      ],
+      certificatesTitle: 'Certificados',
+      certificates: [
+        'EMAG DESENVOLVEDOR - Enap/2022',
+        'Introdução à Programação com a Linguagem Swift - IFB/2022',
+        'Inovando Com CSS - Fundação Bradesco/2022',
+        'Programador de Internet - IFB/2021',
+        'Programador de Sistemas de Informação - IFB/2021',
+        'Operador de Computador - IFB/2020',
+        'Inglês Avançado - PWCursos/2018',
+        'Curso de Informática - PWCursos/2016',
+      ],
+      competenciesTitle: 'Competências',
+      competencies: [
+        'Oralidade e escrita em inglês, com capacidade de leitura técnica razoável',
+        'Conhecimento de princípios e práticas de otimização de código.',
+        'Conhecimento em metodologias ágeis de desenvolvimento de software (Scrum e Kaban)',
+        'Noções básicas em Java, Swift, TypeScript e NextJS',
+        'Desenvolvimento Front-end',
+        'Capacidade de se adaptar às diversas situações',
+      ],
+      experienceTitle: 'Experiência Profissional',
+      experiences: [
+        {
+          period: 'MAIO DE 2023 - JULHO DE 2024',
+          role: 'Desenvolvimento de Aplicativo Web - InovaIF',
+          place: 'p/ o Instituto Federal de Brasília (IFB) - Curso Técnico em Eventos',
+          details: [
+            'Utilização de tecnologias como JavaScript, React, Bootstrap, Express, Node.js, Axios e PostgreSQL para criar uma aplicação com arquitetura em camadas, seguindo metodologias ágeis de desenvolvimento de software;',
+            'Gerenciamento do código-fonte utilizando Git e GitHub para controle de versão e hospedagem em plataforma online;',
+            'Participação em todas as fases do projeto: análise de requisitos, modelagem do banco de dados, desenvolvimento front-end e back-end, testes e deploy da aplicação;',
+            'Implementação de funcionalidades para duas atrizes principais (professoras e alunas), permitindo cadastro de aulas, consultas e inscrições, com regras de negócio personalizadas conforme análise feita com a coordenação do curso.',
+          ],
+        },
+        {
+          period: 'JANEIRO DE 2023 - FEVEREIRO DE 2024',
+          role: 'Estagiária de Desenvolvimento Web',
+          place: 'Instituto Nacional do Seguro Social (INSS)',
+          details: [
+            'Manutenção de sistemas de controle e gestão de dados de infraestrutura do setor de engenharia;',
+            'Contribuição no desenvolvimento de interfaces e automação de processos para o setor;',
+            'Utilização de tecnologias como JavaScript, PHP e PHPMyAdim;',
+            'Gerenciamento do código-fonte utilizando Git e GitLab.',
+          ],
+        },
+        {
+          period: 'JANEIRO DE 2018 - DEZEMBRO DE 2018',
+          role: 'Estagiária de Suporte Administrativo',
+          place: 'Tribunal de Justiça do Distrito Federal e Territórios (TJDFT)',
+          details: [
+            'Atendimento ao cliente e suporte administrativo;',
+            'Organização, cadastro e digitalização de arquivos.',
+          ],
+        },
+      ],
+    },
+  },
+  en: {
+    meta: {
+      lang: 'en',
+      title: 'Fernanda Borges - Web Developer',
+    },
+    nav: {
+      home: 'Home',
+      projects: 'Projects',
+      about: 'About',
+      switchToEnglish: 'Switch to English',
+      switchToPortuguese: 'Switch to Portuguese',
+      language: 'Language',
+    },
+    home: {
+      greeting: "Hi, I'm Fernanda",
+      intro: "I'm a web developer looking for opportunities to expand my knowledge and grow professionally. Feel free to explore and get to know me better!",
+      downloadResume: 'Download résumé',
+      myProjects: 'My Projects',
+      about: 'About',
+      explore: 'EXPLORE',
+      talkToMe: 'Get in touch',
+      contactPitch: "Interested in my work? Let's get in touch and talk",
+      contact: 'Contact',
+      skills: 'Skills',
+      skillsList: 'HTML & CSS / JavaScript / PHP / React / JQuery / Bootstrap / Node.js / Vite / PHPMyAdmin / MySQL / PostgreSQL',
+    },
+    modal: {
+      title: 'Contact information',
+      scanMe: 'Scan me',
+      close: 'Close',
+    },
+    projects: {
+      viewMore: 'View more',
+      viewLess: 'View less',
+    },
+    about: {
+      aboutMe: 'About me',
+      biography: "I'm a Full-Stack developer with a solid foundation in building interactive, responsive interfaces, developed during my academic studies and hands-on experience. I recently graduated as an Internet Systems Technologist and also hold a technical diploma in Web Systems Development. I work with HTML, CSS, JavaScript, React, Flutter, Node.js, PHP, and more, always looking to apply these skills to creative and effective web solutions. I learn quickly, adapt easily, and am constantly looking for new challenges to sharpen my knowledge. I completed an advanced English course and have a reasonable understanding and conversational command of the language. I'm proactive, organized, and creative, always bringing an innovative approach to the projects I take part in. I'm ready to contribute to the team, grow professionally, and add value through my commitment and dedication.",
+      educationTitle: 'Education',
+      education: [
+        {
+          title: 'Technologist in Internet Systems',
+          institution: 'Federal Institute of Brasília (IFB)',
+          period: '03/2022 to 09/2024',
+        },
+        {
+          title: 'Technician in Web Systems Development',
+          institution: 'Federal Institute of Brasília (IFB)',
+          period: '02/2020 to 09/2021',
+        },
+      ],
+      certificatesTitle: 'Certificates',
+      certificates: [
+        'EMAG DEVELOPER - Enap/2022',
+        'Introduction to Programming with Swift - IFB/2022',
+        'Innovating with CSS - Bradesco Foundation/2022',
+        'Internet Programmer - IFB/2021',
+        'Information Systems Programmer - IFB/2021',
+        'Computer Operator - IFB/2020',
+        'Advanced English - PWCursos/2018',
+        'Computer Studies - PWCursos/2016',
+      ],
+      competenciesTitle: 'Competencies',
+      competencies: [
+        'Oral and written English, with reasonable technical reading skills',
+        'Knowledge of code optimization principles and practices',
+        'Experience with agile software development methodologies (Scrum and Kanban)',
+        'Basic knowledge of Java, Swift, TypeScript, and Next.js',
+        'Front-end development',
+        'Ability to adapt to different situations',
+      ],
+      experienceTitle: 'Professional Experience',
+      experiences: [
+        {
+          period: 'MAY 2023 - JULY 2024',
+          role: 'Web Application Development - InovaIF',
+          place: 'for the Federal Institute of Brasília (IFB) - Events Technology Course',
+          details: [
+            'Used technologies such as JavaScript, React, Bootstrap, Express, Node.js, Axios, and PostgreSQL to build a layered application following agile software development methodologies;',
+            'Managed source code with Git and GitHub for version control and online hosting;',
+            'Took part in all project phases: requirements analysis, database modeling, front-end and back-end development, testing, and application deployment;',
+            'Implemented features for two main user roles (teachers and students), enabling class registration, queries, and enrollments, with business rules customized according to the analysis carried out with the course coordination.',
+          ],
+        },
+        {
+          period: 'JANUARY 2023 - FEBRUARY 2024',
+          role: 'Web Development Intern',
+          place: 'National Institute of Social Security (INSS)',
+          details: [
+            'Maintenance of control systems and infrastructure data management for the engineering department;',
+            'Contributed to developing interfaces and automating processes for the department;',
+            'Used technologies such as JavaScript, PHP, and PHPMyAdmin;',
+            'Managed source code with Git and GitLab.',
+          ],
+        },
+        {
+          period: 'JANUARY 2018 - DECEMBER 2018',
+          role: 'Administrative Support Intern',
+          place: 'Court of Justice of the Federal District and Territories (TJDFT)',
+          details: [
+            'Customer service and administrative support;',
+            'Organization, registration, and digitization of files.',
+          ],
+        },
+      ],
+    },
+  },
+};
+
+export default translations;

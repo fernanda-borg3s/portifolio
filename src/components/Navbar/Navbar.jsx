@@ -5,11 +5,13 @@ import Navbar from 'react-bootstrap/Navbar';
 import Nav from 'react-bootstrap/Nav';
 import Git from '../../assets/img/Github.png'
 import CodePen from '../../assets/img/Codepen.png'
+import { useLanguage } from '../../i18n/LanguageContext.jsx';
 import './Navbar.css';
 
 function NavbarHome(){
     const [activeLink, setactiveLink] = useState('/')
     const location = useLocation();
+    const { language, toggleLanguage, t } = useLanguage();
     const [hoveredLink, setHoveredLink] = useState(null);
     const handleMouseEnter = (link) => {
         setHoveredLink(link);
@@ -46,19 +48,29 @@ function NavbarHome(){
                     onMouseEnter={() => handleMouseEnter("/")}
                     onMouseLeave={handleMouseLeave}
                     
-                    >Home</Nav.Link>
+                    >{t('nav.home')}</Nav.Link>
                     <Nav.Link href="/projetos"  className={activeLink == '/projetos' ? 'active' : ''}
                      onMouseEnter={() => handleMouseEnter("/projetos")}
                      onMouseLeave={handleMouseLeave}                   
-                     >Projetos</Nav.Link>
+                     >{t('nav.projects')}</Nav.Link>
                     <Nav.Link href="/sobre"  className={activeLink == '/sobre' ? 'active' : ''}
                     onMouseEnter={() => handleMouseEnter("/sobre")}
                     onMouseLeave={handleMouseLeave}
-                    >Sobre</Nav.Link>
+                    >{t('nav.about')}</Nav.Link>
                 </Nav>
-                <Navbar.Toggle />
-                <Navbar.Collapse className="justify-content-end">
+                <Navbar.Toggle aria-controls="navbar-principal" />
+                <Navbar.Collapse id="navbar-principal" className="justify-content-end">
                     <div className="rede-social d-flex ">
+                        <button
+                            type="button"
+                            className="language-toggle"
+                            onClick={toggleLanguage}
+                            title={language === 'pt' ? t('nav.switchToEnglish') : t('nav.switchToPortuguese')}
+                            aria-label={language === 'pt' ? t('nav.switchToEnglish') : t('nav.switchToPortuguese')}
+                        >
+                            <i className="bi bi-globe2" aria-hidden="true"></i>
+                            <span>{language === 'pt' ? 'EN' : 'PT'}</span>
+                        </button>
                         <a href="https://github.com/fernanda-borg3s" target="_blank">
                             <img src={Git}/>
                           

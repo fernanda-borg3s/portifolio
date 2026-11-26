@@ -28,6 +28,7 @@ Este portfólio contém:
 - Design moderno e responsivo
 - Animações suaves com efeitos visuais interativos
 - Cards de projetos com links externos
+- Alternância de idioma entre português e inglês (ícone de globe na navegação, com preferência salva no navegador)
 
 ## 📸 Pré-visualização
 

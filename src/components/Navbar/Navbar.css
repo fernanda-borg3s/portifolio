@@ -90,7 +90,8 @@
     box-shadow: rgb(255, 255, 255) -5px -5px 10px 0px, rgba(170, 209, 204, 0.5) 5px 5px 10px 0px;
     background: linear-gradient(rgb(249, 255, 255) 0%, rgb(240, 240, 243) 100%);  
 } */
-div.rede-social a{
+div.rede-social a,
+div.rede-social .language-toggle{
     text-decoration: none;
     border-radius: 32px;
     width: 60px;
@@ -115,6 +116,34 @@ div.rede-social a{
     /* height: 60px; */
   
 }
-.rede-social a:hover{
+.language-toggle{
+    border: 0;
+    width: auto;
+    gap: 6px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: bold;
+    color: #78A59F;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+.language-toggle i{
+    font-size: 28px;
+    line-height: 1;
+    color: #78A59F;
+}
+.language-toggle span{
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+.language-toggle:hover{
+    transform: translateY(-2px);
+}
+.language-toggle:focus-visible{
+    outline: 2px solid #78A59F;
+    outline-offset: 3px;
+}
+.rede-social a:hover,
+.rede-social .language-toggle:hover{
     box-shadow: rgba(255, 255, 255) -1px -1px 2px 0px, rgb(170, 209, 204, 0.5) 1px 1px 2px 0px;
 }

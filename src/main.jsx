@@ -7,6 +7,7 @@ import Sobre from './pages/Sobre/Sobre.jsx';
 import Projetos from './pages/Projetos/Projetos.jsx';
 import Home from './pages/Home/Home.jsx';
 import NavbarHome from './components/Navbar/Navbar.jsx';
+import { LanguageProvider } from './i18n/LanguageContext.jsx';
 
 
 const router = createBrowserRouter([
@@ -31,6 +32,8 @@ const router = createBrowserRouter([
 ]);
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <RouterProvider router={router} />
+    <LanguageProvider>
+      <RouterProvider router={router} />
+    </LanguageProvider>
   </StrictMode>,
 )

@@ -8,13 +8,14 @@ import Ancora from "../../components/Button/Ancora.jsx";
 import Footer from "../../components/Footer/Footer";
 import Particle from "../../components/Particles/Particles";
 import Modals from '../../components/Modals/Modals';
+import { useLanguage } from '../../i18n/LanguageContext.jsx';
 import ImgProjetos from '../../assets/img/Pages.png'
 import ImgAvatar from '../../assets/img/Avatar.png'
 import './Home.css'
 
 
 function Home(){
-
+    const { t } = useLanguage();
     const [show, setShow] = useState(false);
 
     const handleShow = () => setShow(true);
@@ -25,11 +26,11 @@ function Home(){
                 <Col className="col-6">
                     <GridLayout >
                         <div className='row w-100 d-flex flex-colum'>
-                            <h1 className=''>Olá, eu sou a Fernanda</h1>
+                            <h1 className=''>{t('home.greeting')}</h1>
                             <div className=''>
-                                <p >Sou uma desenvolvedora web, em busca de oportunidades para expandir meus conhecimentos e crescer profissionalmente. Sinta-se à vontade para explorar e me conhecer melhor!</p>
+                                <p >{t('home.intro')}</p>
                                 <div className=''>
-                                <a className="btn-contato" href="/FernandaBorgesCurriculo.pdf" download="Curriculo-FernandaBorges.pdf" type="application/pdf" style={{width: '150px'}}>Baixar currículo</a>
+                                <a className="btn-contato" href="/FernandaBorgesCurriculo.pdf" download="Curriculo-FernandaBorges.pdf" type="application/pdf" style={{width: '150px'}}>{t('home.downloadResume')}</a>
                                 </div>                               
                             </div>                         
                         </div>
@@ -42,9 +43,9 @@ function Home(){
                          <img src={ImgProjetos} style={{width:'150px'}}/>
                         </div>
                         <div className='row w-100'>
-                        <h1 className='mt-2'>Meus Projetos</h1>
+                        <h1 className='mt-2'>{t('home.myProjects')}</h1>
                         <div className='texto-grid d-flex justify-content-between align-items-center'>
-                            <p >EXPLORAR</p>
+                            <p >{t('home.explore')}</p>
                             <div className=''>
                             <Ancora size='arrow-right' onLink='/projetos'>
                             <i className="bi bi-chevron-right"></i>
@@ -61,9 +62,9 @@ function Home(){
                          <img src={ImgAvatar} style={{width:'130px'}} />
                         </div>
                         <div className='row w-100 '>
-                        <h1 className='mt-2'>Sobre</h1>
+                        <h1 className='mt-2'>{t('home.about')}</h1>
                         <div className='texto-grid d-flex justify-content-between align-items-center'>
-                            <p >EXPLORAR</p>
+                            <p >{t('home.explore')}</p>
                             <div className=''>
                             <Ancora size='arrow-right' onLink='/sobre'>
                             <i className="bi bi-chevron-right"></i>
@@ -79,11 +80,11 @@ function Home(){
                 <Col> 
                     <GridLayout>
                         <div className='row w-100 d-flex flex-colum '>
-                            <h1 className=''>Falar comigo</h1>
+                            <h1 className=''>{t('home.talkToMe')}</h1>
                             <div className=''>
-                                <p >Interessado no meu trabalho? Entre em contato e vamos conversar</p>
+                                <p >{t('home.contactPitch')}</p>
                                 <div className=''>
-                                <Button size='btn-contato' onClick={handleShow}>Contato</Button>
+                                <Button size='btn-contato' onClick={handleShow}>{t('home.contact')}</Button>
                                 </div>                               
                             </div>                         
                         </div>
@@ -99,11 +100,11 @@ function Home(){
                 <Col className="col-6">
                     <GridLayout >
                           <div className='row w-100 '>
-                            <h1 className=''>Habilidades</h1>
+                            <h1 className=''>{t('home.skills')}</h1>
                             <div className='texto-grid d-flex'>
                             
                                 <div className='div-inside-skills'>
-                                <p className="p-2 fs-5">HTML & CSS  /  JavaScript  /  PHP / React / JQuery / Bootstrap / Node.js / Vite / PHPMyAdmin / MySQL / PostgreSQL </p>
+                                <p className="p-2 fs-5">{t('home.skillsList')}</p>
                                 </div>                               
                             </div>                         
                         </div>
